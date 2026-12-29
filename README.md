@@ -1,4 +1,6 @@
-## こんにちは、フィクリです👋
+<img alt="Seolah <tonenonet tonet>" src="https://github.com/ikkifik/ikkifik/blob/master/tonenonett.gif?raw=true" width="100%">
+
+<!-- ## こんにちは、フィクリです👋
 
 **CS MS @ Shizuoka University.**  
 Currently into environmental and climate topics, especially remote sensing data.  
@@ -12,7 +14,7 @@ Interested in data engineering, data mining, and high-performance computing.
 **Miscellaneous:**
 - 🎧 Lately, I've been enjoying listening to [Spotify](https://open.spotify.com/playlist/0C2fGRUw6gfDeotNMlTf45).
 - ✍️ Pouring ideas into [zuhdifikri.my.id](https://zuhdifikri.my.id/) in my free time.
-- 👀 Wildly curious about **Geography**, **Mathematics**, and **Psychology**.
+- 👀 Wildly curious about **Geography**, **Mathematics**, and **Psychology**. -->
 
 
 <!--
