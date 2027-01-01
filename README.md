@@ -1,4 +1,4 @@
-<img alt="Seolah ((tonenonet tonet))" src="https://github.com/ikkifik/ikkifik/blob/master/tonenonett.gif?raw=true" width="100%">
+<img alt="You may have a screen reader, but you still got Oline rolled. Yes, this is a gif of Oline Manuel's ((tonenonet tonet))" src="https://github.com/ikkifik/ikkifik/blob/master/tonenonett.gif?raw=true" width="100%">
 
 <!-- ## こんにちは、フィクリです👋
 
